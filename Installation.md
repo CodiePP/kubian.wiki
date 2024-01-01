@@ -81,3 +81,7 @@ index a432298..7fd6c57 100644
     8.3. add package source: `echo 'deb [signed-by=/etc/apt/keyrings/kubernetes-apt-keyring.gpg] https://pkgs.k8s.io/core:/stable:/v1.28/deb/ /' | tee /etc/apt/sources.list.d/kubernetes.list`
 
     8.4. installation: `apt update && apt install -y kubelet kubeadm kubectl && apt-mark hold kubelet kubeadm kubectl`
+
+9. now it's ready to: [[Install Master Node]]
+
+10. [[Add Compute Nodes]] to a cluster
