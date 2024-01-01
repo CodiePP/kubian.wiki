@@ -1,3 +1,3 @@
 ## Show off your deployment
 
-* [[LaptopGraveYard01]]
+* [[LaptopGraveyard01]]
