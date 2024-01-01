@@ -6,4 +6,6 @@
 
 - [[Add Compute Nodes]]
 
+[[Tools]]
+
 [[HallOfFame]]
