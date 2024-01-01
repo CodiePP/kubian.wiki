@@ -3,7 +3,10 @@
 A [[Debian]] based [[Kubernetes]] setup that connects some old laptops and leftover computers into a distributed computing cluster.
 
 * [[Installation]]
-* [[Node]] preparations
+
+   - [[Install Master Node]]
+
+   - [[Add Compute Nodes]]
 
 * [[Tools]] to simplify cluster management
 
