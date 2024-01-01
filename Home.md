@@ -1,6 +1,6 @@
 # Kubian
 
-A [[Debian]] based [[Kubernetes]] setup that connects some old laptops and leftover computers into a distributed computing cluster.
+A [Debian](https://www.debian.org/) based [Kubernetes](https://kubernetes.io/) setup that connects some old laptops and leftover computers into a distributed computing cluster.
 
 * [[Installation]]
 
