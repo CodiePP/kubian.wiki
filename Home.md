@@ -10,7 +10,7 @@ A [Debian](https://www.debian.org/) based [Kubernetes](https://kubernetes.io/) s
 
 * [[Tools]] to simplify cluster management
 
-* [[Examples]] that demonstrate the use of a HPC
+* [[Recipes]] that demonstrate the use of a Kubernetes cluster
 
 * [[HallOfFame]] on cluster deployments
 
