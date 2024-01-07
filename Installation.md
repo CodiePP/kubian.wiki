@@ -1,4 +1,4 @@
-# 10 Steps to create a Kubernetes cluster
+# 10 Steps in ten minutes to create a Kubernetes cluster
 
 1. install Debian to your newly created VM and boot into it
 
