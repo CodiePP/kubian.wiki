@@ -1,3 +1,5 @@
+# 10 Steps to create a Kubernetes cluster
+
 1. install Debian to your newly created VM and boot into it
 
 2. get newest updates: `apt update && apt upgrade -y`
