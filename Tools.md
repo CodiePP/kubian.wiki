@@ -7,3 +7,4 @@
 
     - capturing metrics from pods and nodes: project [kube-prometheus](https://github.com/prometheus-operator/kube-prometheus)
 
+* [[Kubernetes Dashboard]]: a dashboard highlighting activities in the cluster
