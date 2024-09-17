@@ -47,3 +47,7 @@ NOTE: In case port-forward command does not work, make sure that kong service na
 Dashboard will be available at:
   https://localhost:8443
 ```
+
+it then remains to create a service account and a token for it:
+
+see https://github.com/kubernetes/dashboard/blob/master/docs/user/access-control/creating-sample-user.md
