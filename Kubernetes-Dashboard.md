@@ -51,3 +51,9 @@ Dashboard will be available at:
 it then remains to create a service account and a token for it:
 
 see https://github.com/kubernetes/dashboard/blob/master/docs/user/access-control/creating-sample-user.md
+
+The token for the service account "admin-user" can be recreated with:
+
+```sh
+kubectl -n kubernetes-dashboard create token admin-user
+```
