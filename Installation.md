@@ -78,9 +78,9 @@ index a432298..7fd6c57 100644
 
     8.1. add required packages: `apt install -y apt-transport-https ca-certificates curl gpg`
 
-    8.2. accept and install the package signature: `curl -fsSL https://pkgs.k8s.io/core:/stable:/v1.28/deb/Release.key | gpg --dearmor -o /etc/apt/keyrings/kubernetes-apt-keyring.gpg`
+    8.2. accept and install the package signature: `curl -fsSL https://pkgs.k8s.io/core:/stable:/v1.32/deb/Release.key | sudo gpg --dearmor -o /etc/apt/keyrings/kubernetes-apt-keyring.gpg`
 
-    8.3. add package source: `echo 'deb [signed-by=/etc/apt/keyrings/kubernetes-apt-keyring.gpg] https://pkgs.k8s.io/core:/stable:/v1.28/deb/ /' | tee /etc/apt/sources.list.d/kubernetes.list`
+    8.3. add package source: `echo 'deb [signed-by=/etc/apt/keyrings/kubernetes-apt-keyring.gpg] https://pkgs.k8s.io/core:/stable:/v1.32/deb/ /' | sudo tee /etc/apt/sources.list.d/kubernetes.list`
 
     8.4. installation: `apt update && apt install -y kubelet kubeadm kubectl && apt-mark hold kubelet kubeadm kubectl`
 
