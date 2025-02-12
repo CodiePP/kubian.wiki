@@ -17,6 +17,21 @@
 
 ----
 
+## Utilities
+
+### IT Tools
+<details>
+  <summary>[[IT Tools]] handy tools for IT people</summary>
+![screenshot of IT Tools](imgs/it-tools.png)
+</details>
+
+### Stirling PDF
+<details>
+  <summary>[[Stirling PDF]] manipulate _PDF_ files in various ways</summary>
+![screenshot of Stirling PDF](imgs/stirling-pdf.png)
+</details>
+
+
 ## Databases
 
 ### PostgreSQL - simple
