@@ -42,7 +42,7 @@
 
 ### PostgreSQL - high-availability
 <details open>
-  <summary>[[PostgreSQL High-Availability]]</summary>
+  <summary>[[PostgreSQL High Availability]]</summary>
 - multi-instance setup of PostgreSQL with high-availability
 </details>
 
