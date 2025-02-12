@@ -19,61 +19,61 @@
 
 ## Utilities
 
-### IT Tools
+### [[IT Tools|IT-Tools]]
 <details>
-  <summary>[[IT Tools]] handy tools for IT people</summary>
+  <summary>[IT Tools](IT-Tools) handy tools for IT people</summary>
 ![screenshot of IT Tools](imgs/it-tools.png)
 </details>
 
-### Stirling PDF
+### [[Stirling PDF|Stirling-PDF]]
 <details>
-  <summary>[[Stirling PDF]] manipulate _PDF_ files in various ways</summary>
+  <summary>[Stirling PDF](Stirling-PDF) manipulate _PDF_ files in various ways</summary>
 ![screenshot of Stirling PDF](imgs/stirling-pdf.png)
 </details>
 
 
 ## Databases
 
-### PostgreSQL - simple
+### [[PostgreSQL]] - simple
 <details open>
-  <summary>[[PostgreSQL]] single instance</summary>
+  <summary>[PostgreSQL](PostgreSQL) single instance</summary>
 - single instance setup of PostgreSQL
 </details>
 
-### PostgreSQL - high-availability
+### [[PostgreSQL High Availability|PostgreSQL-High-Availability]]
 <details open>
-  <summary>[[PostgreSQL High Availability]]</summary>
+  <summary>[PostgreSQL High Availability](PostgreSQL-High-Availability)</summary>
 - multi-instance setup of PostgreSQL with high-availability
 </details>
 
-### MariaDB
+### [[MariaDB]]
 <details open>
-  <summary>[[MariaDB]] - the mysql equivalent</summary>
-- single instance setup of [[MariaDB]]
+  <summary>[MariaDB](MariaDB) - the mysql equivalent</summary>
+- single instance setup of [MariaDB](MariaDB)
 </details>
 
 ## CI/CD
 
-### Tekton
+### [[Tekton]]
 <details open>
-  <summary>[[Tekton]] CI/CD</summary>
-- CI/CD pipelines created using [[Tekton]]
+  <summary>[Tekton](Tekton) CI/CD</summary>
+- CI/CD pipelines created using [Tekton](Tekton)
 </details>
 
 ## Storage
 
-### MinIO
+### [[MinIO]]
 
-### NFS Storage Provider
+### [[NFS Storage Provider|NFS-Storage-Provider]]
 <details open>
-  <summary>[[NFS Storage Provider]]</summary>
-- use NFS as storage provider for pods: [[NFS Storage Provider]]
+  <summary>[NFS Storage Provider](NFS-Storage-Provider)</summary>
+- use NFS as storage provider for pods: [NFS Storage Provider](NFS-Storage-Provider)
 </details>
 
 ## Various
-### Private Docker Registry
+### Private Docker [[Registry]]
 <details open>
-  <summary>[[Registry]]</summary>
-- private Docker [[Registry]] that holds your Docker images
+  <summary>[Registry](Registry)</summary>
+- private Docker [Registry](Registry) that holds your Docker images
 </details>
 
