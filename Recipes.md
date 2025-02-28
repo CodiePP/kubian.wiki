@@ -3,6 +3,8 @@
 
 ## Table of contents
 
+- [Applications](#applications)
+  - [JupyterHub](#jupyterhub)
 - [Databases](#databases)
   - [PostgreSQL simple](#postgresql---simple)
   - [PostgreSQL high-availability](#postgresql---high-availability)
@@ -16,6 +18,16 @@
   - [Docker Registry](#private-docker-registry)
 
 ----
+
+## Applications
+
+### [[JupyterHub]]
+<details>
+  <summary>[JupyterHub](JupyterHub) multiuser Jupyter server</summary>
+- starts one instance pod per user
+- keeps user's data in persistent storage
+</details>
+
 
 ## Utilities
 
