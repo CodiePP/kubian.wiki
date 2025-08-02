@@ -8,6 +8,7 @@
 - [Databases](#databases)
   - [PostgreSQL simple](#postgresql---simple)
   - [PostgreSQL high-availability](#postgresql---high-availability)
+  - [pgAdmin4](#pgadmin4)
   - [MariaDB](#mariadb)
 - [CI/CD](#cicd)
   - [Tekton](#tekton)
@@ -60,7 +61,7 @@
 
 ### [[pgAdmin4]] - PostgreSQL administration UI
 <details open>
-  <summary>[pgAdmin4](PostgreSQL administration UI)</summary>
+  <summary>[pgAdmin4](pgAdmin4) - PostgreSQL administration UI</summary>
 - administration of PostgreSQL databases and querying UI
 </details>
 
