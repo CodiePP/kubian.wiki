@@ -14,6 +14,7 @@ kubectl create namespace ${NAMESPACE}
 1. set secret for pgadmin4
 
 `echo -n "dev@company.com" | base64`
+
 `echo -n "my-very-strong-secret" | base64`
 
 ```yaml
