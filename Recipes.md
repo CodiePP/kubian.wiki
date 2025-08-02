@@ -58,6 +58,12 @@
 - multi-instance setup of PostgreSQL with high-availability
 </details>
 
+### [[pgAdmin4]] - PostgreSQL administration UI
+<details open>
+  <summary>[pgAdmin4](PostgreSQL administration UI)</summary>
+- administration of PostgreSQL databases and querying UI
+</details>
+
 ### [[MariaDB]]
 <details open>
   <summary>[MariaDB](MariaDB) - the mysql equivalent</summary>
